@@ -25,7 +25,6 @@
         <category android:name="android.intent.category.DEFAULT"/>
         <category android:name="android.intent.category.BROWSABLE"/>
         <data android:scheme="spagolive"/>
-        <data android:scheme="com.spagolive.app"/>
       </intent-filter>
     </activity>
   </application>
